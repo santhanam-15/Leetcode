@@ -5,7 +5,7 @@ class Solution {
             if(i==0){
                 c++;
                 res=res+c;
-            }else if(i!=0){
+            }else{
                 c=0;
             }
         }
