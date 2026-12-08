@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2215-find-the-difference-of-two-arrays](https://github.com/pskiskpskisk/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2227-encrypt-and-decrypt-strings](https://github.com/pskiskpskisk/Leetcode/tree/master/2227-encrypt-and-decrypt-strings) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/pskiskpskisk/Leetcode/tree/master/2300-successful-pairs-of-spells-and-potions) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/pskiskpskisk/Leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/pskiskpskisk/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 | [2553-separate-the-digits-in-an-array](https://github.com/pskiskpskisk/Leetcode/tree/master/2553-separate-the-digits-in-an-array) |
 | [2751-robot-collisions](https://github.com/pskiskpskisk/Leetcode/tree/master/2751-robot-collisions) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1137-n-th-tribonacci-number](https://github.com/pskiskpskisk/Leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [2348-number-of-zero-filled-subarrays](https://github.com/pskiskpskisk/Leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [3099-harshad-number](https://github.com/pskiskpskisk/Leetcode/tree/master/3099-harshad-number) |
 | [3871-count-commas-in-range-ii](https://github.com/pskiskpskisk/Leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/pskiskpskisk/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
