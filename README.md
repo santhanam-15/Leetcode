@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/pskiskpskisk/Leetcode/tree/master/0217-contains-duplicate) |
 | [0334-increasing-triplet-subsequence](https://github.com/pskiskpskisk/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/pskiskpskisk/Leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [0706-design-hashmap](https://github.com/pskiskpskisk/Leetcode/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/pskiskpskisk/Leetcode/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/pskiskpskisk/Leetcode/tree/master/0735-asteroid-collision) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/pskiskpskisk/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/pskiskpskisk/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/pskiskpskisk/Leetcode/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/pskiskpskisk/Leetcode/tree/master/0389-find-the-difference) |
+| [0706-design-hashmap](https://github.com/pskiskpskisk/Leetcode/tree/master/0706-design-hashmap) |
 | [1207-unique-number-of-occurrences](https://github.com/pskiskpskisk/Leetcode/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/pskiskpskisk/Leetcode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/pskiskpskisk/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0206-reverse-linked-list](https://github.com/pskiskpskisk/Leetcode/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/pskiskpskisk/Leetcode/tree/master/0328-odd-even-linked-list) |
+| [0706-design-hashmap](https://github.com/pskiskpskisk/Leetcode/tree/master/0706-design-hashmap) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/pskiskpskisk/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/pskiskpskisk/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Math
@@ -253,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/pskiskpskisk/Leetcode/tree/master/0208-implement-trie-prefix-tree) |
+| [0706-design-hashmap](https://github.com/pskiskpskisk/Leetcode/tree/master/0706-design-hashmap) |
 | [0933-number-of-recent-calls](https://github.com/pskiskpskisk/Leetcode/tree/master/0933-number-of-recent-calls) |
 | [2227-encrypt-and-decrypt-strings](https://github.com/pskiskpskisk/Leetcode/tree/master/2227-encrypt-and-decrypt-strings) |
 | [2336-smallest-number-in-infinite-set](https://github.com/pskiskpskisk/Leetcode/tree/master/2336-smallest-number-in-infinite-set) |
@@ -322,4 +326,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/pskiskpskisk/Leetcode/tree/master/0334-increasing-triplet-subsequence) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/pskiskpskisk/Leetcode/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
