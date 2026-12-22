@@ -1,16 +1,41 @@
 class Solution {
     public int minDeletion(String s, int k) {
-        int[] temp = new int[26];
-        int res=0;
-        for(char i : s.toCharArray()){
-            temp[i-'a']++;
-        }
-        Arrays.sort(temp);
-        for(int i=25 ;i>25-k;i--){
-            if(temp[i]!=0){
-                res+=temp[i];
+        int[] arr = new int[26];
+        int distinct = 0;
+
+        for(int i=0;i<s.length();i++){
+            int x = s.charAt(i)-'a';
+
+            if(arr[x] == 0){
+                distinct++;
             }
+
+            arr[x]++;
         }
-        return s.length()-res;
+
+        if(distinct == k){
+            return 0;
+        }
+
+        int count = 0;
+
+        while(distinct > k){
+            int min = Integer.MAX_VALUE;
+            int pos = 0;
+
+            for(int i=0;i<26;i++){
+                if(arr[i] != 0  && min > arr[i]){
+                    min = arr[i];
+                    pos = i;
+                }
+            }
+
+            count += arr[pos];
+            arr[pos] = 0;
+            distinct--;
+        }
+
+        return count;
+
     }
 }
