@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/pskiskpskisk/Leetcode/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/pskiskpskisk/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/pskiskpskisk/Leetcode/tree/master/1207-unique-number-of-occurrences) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/pskiskpskisk/Leetcode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1268-search-suggestions-system](https://github.com/pskiskpskisk/Leetcode/tree/master/1268-search-suggestions-system) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/pskiskpskisk/Leetcode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/pskiskpskisk/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/pskiskpskisk/Leetcode/tree/master/0735-asteroid-collision) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/pskiskpskisk/Leetcode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [2352-equal-row-and-column-pairs](https://github.com/pskiskpskisk/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/pskiskpskisk/Leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2553-separate-the-digits-in-an-array](https://github.com/pskiskpskisk/Leetcode/tree/master/2553-separate-the-digits-in-an-array) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1137-n-th-tribonacci-number](https://github.com/pskiskpskisk/Leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1252-cells-with-odd-values-in-a-matrix](https://github.com/pskiskpskisk/Leetcode/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [2348-number-of-zero-filled-subarrays](https://github.com/pskiskpskisk/Leetcode/tree/master/2348-number-of-zero-filled-subarrays) |
 | [3099-harshad-number](https://github.com/pskiskpskisk/Leetcode/tree/master/3099-harshad-number) |
 | [3871-count-commas-in-range-ii](https://github.com/pskiskpskisk/Leetcode/tree/master/3871-count-commas-in-range-ii) |
